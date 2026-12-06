@@ -1,0 +1,6 @@
+{
+  "name": "Observatorio Comunitario",
+  "description": "Plataforma académica para estudiantes de Psicología Comunitaria en Chile. Explora el marco legal chileno y proyectos de intervención territorial con búsqueda fundamentada.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
